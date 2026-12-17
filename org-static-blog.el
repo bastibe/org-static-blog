@@ -318,7 +318,8 @@ Only if og tags are enabled. It can be overridden with the
      ("es" . "Otros artículos")
      ("fr" . "Autres articles")
      ("zh" . "其他帖子")
-     ("ja" . "他の投稿"))
+     ("ja" . "他の投稿")
+     ("nb_NO" . "Andre poster"))
     (date-format
      ("en" . "%d %b %Y")
      ("pl" . "%Y-%m-%d")
@@ -328,7 +329,8 @@ Only if og tags are enabled. It can be overridden with the
      ("es" . "%d/%m/%Y")
      ("fr" . "%d-%m-%Y")
      ("zh" . "%Y-%m-%d")
-     ("ja" . "%Y/%m/%d"))
+     ("ja" . "%Y/%m/%d")
+     ("nb_NO" . "%d.%m.%Y"))
     (tags
      ("en" . "Tags")
      ("pl" . "Tagi")
@@ -338,7 +340,8 @@ Only if og tags are enabled. It can be overridden with the
      ("es" . "Categoría")
      ("fr" . "Tags")
      ("zh" . "标签")
-     ("ja" . "タグ"))
+     ("ja" . "タグ")
+     ("nb_NO" . "Merkelapper"))
     (archive
      ("en" . "Archive")
      ("pl" . "Archiwum")
@@ -348,7 +351,8 @@ Only if og tags are enabled. It can be overridden with the
      ("es" . "Archivo")
      ("fr" . "Archive")
      ("zh" . "归档")
-     ("ja" . "アーカイブ"))
+     ("ja" . "アーカイブ")
+     ("nb_NO" . "Arkiv"))
     (posts-tagged
      ("en" . "Posts tagged")
      ("pl" . "Wpisy z tagiem")
@@ -358,7 +362,8 @@ Only if og tags are enabled. It can be overridden with the
      ("es" . "Artículos de la categoría")
      ("fr" . "Articles tagués")
      ("zh" . "打标签的帖子")
-     ("ja" . "タグ付けされた投稿"))
+     ("ja" . "タグ付けされた投稿")
+     ("nb_NO" . "Poster merket"))
     (no-prev-post
      ("en" . "There is no previous post")
      ("pl" . "Poprzedni wpis nie istnieje")
@@ -368,7 +373,8 @@ Only if og tags are enabled. It can be overridden with the
      ("es" . "No existe un artículo precedente")
      ("fr" . "Il n'y a pas d'article précédent")
      ("zh" . "无更旧的帖子")
-     ("ja" . "前の投稿はありません"))
+     ("ja" . "前の投稿はありません")
+     ("nb_NO" . "Det er ingen tidligere poster"))
     (no-next-post
      ("en" . "There is no next post")
      ("pl" . "Następny wpis nie istnieje")
@@ -378,7 +384,8 @@ Only if og tags are enabled. It can be overridden with the
      ("es" . "No hay artículo siguiente")
      ("fr" . "Il n'y a pas d'article suivants")
      ("zh" . "无更新的帖子")
-     ("ja" . "次の投稿はありません"))
+     ("ja" . "次の投稿はありません")
+     ("nb_NO" . "Det er ingen nyere poster"))
     (title
      ("en" . "Title: ")
      ("pl" . "Tytuł: ")
@@ -388,7 +395,8 @@ Only if og tags are enabled. It can be overridden with the
      ("es" . "Título: ")
      ("fr" . "Titre : ")
      ("zh" . "标题：")
-     ("ja" . "タイトル: "))
+     ("ja" . "タイトル: ")
+     ("nb_NO" . "Tittel: "))
     (filename
      ("en" . "Filename: ")
      ("pl" . "Nazwa pliku: ")
@@ -398,7 +406,8 @@ Only if og tags are enabled. It can be overridden with the
      ("es" . "Nombre del archivo: ")
      ("fr" . "Nom du fichier :")
      ("zh" . "文件名：")
-     ("ja" . "ファイル名: "))))
+     ("ja" . "ファイル名: ")
+     ("nb_NO" . "Filnavn: "))))
 
 (defun concat-to-dir (dir filename)
   "Concat filename to another path interpreted as a directory."
